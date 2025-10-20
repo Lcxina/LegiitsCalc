@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="3yUd7lLeF0r5_GjJgPwNBOZDNP02SKW_XUP199SdsbU" />
+  <title>LEGIITS - Calculadora Veloz</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <img src="logo.png" alt="LEGIITS Logo" class="logo" onerror="this.style.display='none'">
+      <h1>🔱 LEGIITS — Calculadora Veloz</h1>
+
+      <div class="input-group">
+        <label for="valor">Valor sujo (R$)</label>
+        <input type="text" id="valor" placeholder="Digite apenas números" inputmode="numeric" autocomplete="off" title="Valor completo será mostrado aqui">
+        <div id="escala" class="escala">—</div>
+      </div>
+
+      <div class="input-group">
+        <label for="porcentagem">Porcentagem LEGIITS (%)</label>
+        <input type="range" id="porcentagem" min="25" max="30" step="1" value="30">
+        <div class="sub">
+          <span id="pctLabel">30%</span>
+          <button type="button" id="btnNormal">Normal (30%)</button>
+          <button type="button" id="btnParceria">Parceria (25%)</button>
+        </div>
+      </div>
+
+      <button id="btnCalc">Calcular</button>
+
+      <div class="resultados">
+        <div class="grid-2">
+          <div class="caixa caixa-legiits">
+            <h2>Lavador (LEGIITS)</h2>
+            <div class="sub">Recebe a porcentagem definida</div>
+            <div class="valor" id="outLEGIITS">R$ 0</div>
+          </div>
+          <div class="caixa caixa-cliente">
+            <h2>Cliente</h2>
+            <div class="sub">Recebe o restante</div>
+            <div class="valor" id="outCliente">R$ 0</div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <small>LEGIITS • Dourado & Preto • FiveM</small>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

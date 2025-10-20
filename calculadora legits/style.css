@@ -1,0 +1,111 @@
+:root{
+  --bg1:#000;
+  --bg2:#170c00;
+  --txt:#fff;
+  --txt-dim:#ffffff;
+  --legits:#ffce00;
+  --cliente:#62f009;
+  --line:#464343;
+}
+
+*{box-sizing:border-box;}
+html,body{height:100%;margin:0;font-family:'Segoe UI', sans-serif;color:var(--txSt);}
+
+body{
+  background:linear-gradient(135deg, var(--bg1), var(--bg2));
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.wrap{width:100%;max-width:500px;}
+
+.card{
+  background:rgba(67, 46, 13, 0.95);
+  border:1.5px solid var(--line);
+  border-radius:16px;
+  padding:20px;
+  box-shadow:0 0 25px rgba(255, 201, 85, 0.6);
+  transition:0.3s;
+}
+
+.logo{
+  width:80px;
+  display:block;
+  margin:0 auto 10px;
+  filter:drop-shadow(0 0 10px var(--line));
+}
+
+h1{
+  text-align:center;
+  color:var(--legits);
+  margin-bottom:20px;
+  text-shadow:0 0 10px var(--legits);
+}
+
+.input-group{margin-bottom:15px;}
+label{display:block;margin-bottom:5px;color:var(--txt-dim);}
+input[type="text"], input[type="range"]{
+  width:100%;
+  padding:14px;
+  font-size:18px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  background:#744f01;
+  color:var(--txt);
+  outline:none;
+  box-shadow:inset 0 0 8px rgba(255, 225, 0, 0.4);
+}
+input[type="text"]:focus,input[type="range"]:focus{border-color:var(--legits);box-shadow:0 0 12px var(--legits);}
+.escala{margin-top:5px;color:#ffe435;font-size:14px;min-height:18px;}
+.sub{font-size:13px;color:#fff1a8;margin-top:4px;}
+
+.sub button{
+  margin-left:8px;
+  padding:2px 6px;
+  font-size:13px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  background:linear-gradient(90deg,#a47e1b,#edf72d);
+  color:#fff;
+  transition:0.2s;
+}
+.sub button:hover{transform:translateY(-1px);box-shadow:0 0 10px var(--legits);}
+
+button#btnCalc{
+  width:100%;
+  padding:16px;
+  font-weight:bold;
+  font-size:18px;
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:linear-gradient(90deg, #ffce00,#878686);
+  box-shadow:0 0 15px rgba(234, 230, 9, 0.7);
+  transition:0.2s;
+}
+button#btnCalc:hover{box-shadow:0 0 20px rgb(230, 246, 18);transform:translateY(-1px);}
+
+.resultados{margin-top:20px;}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+
+.caixa{
+  background:#704403;
+  padding:18px;
+  border-radius:12px;
+  text-align:center;
+  border:1px solid rgba(255,255,255,0.1);
+  transition:0.2s;
+}
+.caixa:hover{transform:scale(1.02);box-shadow:0 0 15px rgba(181, 164, 84, 0.5);}
+
+.caixa h2{margin-bottom:5px;}
+.valor{font-size:24px;font-weight:bold;}
+
+.caixa-legits .valor{color:var(--legits);text-shadow:0 0 12px var(--legits);}
+.caixa-cliente .valor{color:var(--cliente);text-shadow:0 0 12px var(--cliente);}
+
+footer{text-align:center;margin-top:15px;color:#fff1a8;opacity:0.85;}
